@@ -6,8 +6,7 @@ REVIEW_TYPE="${2:-general}"
 case "$REVIEW_TYPE" in
   security)
     PROMPT="Review this code for: \
-     1. Security issues only. \
-     Provide specific, actionable feedback."
+     1. Security issues only."
     ;;
   performance)
     PROMPT="Review this code for: \
