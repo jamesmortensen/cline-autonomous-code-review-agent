@@ -1,5 +1,6 @@
 #!/bin/bash
 
+# defaults to HEAD and a general review
 COMMIT="${1:-HEAD}"
 REVIEW_TYPE="${2:-general}"
 
